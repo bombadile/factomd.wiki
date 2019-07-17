@@ -1,6 +1,7 @@
 # A proposal for refactoring of `ack` method of factomd API
 
 This API call is used to find the status of a transaction, whether it be a factoid, reveal entry, or commit entry.
+https://docs.factomprotocol.org/start/factom-api-docs/factomd-api#ack
 
 When using this, you must specify the type of the transaction by giving the chainid field 1 of 3 values:
 * `f` for factoid transactions
