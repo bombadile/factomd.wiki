@@ -32,4 +32,4 @@ When using this, you must specify the type of the transaction by giving the chai
 * `c` for entry credit transactions (commit entry/chain)
 * `e` for reveal entry/chain
 
-P.S. `################################################################` also works for reveal entry/chain, so existing clients/libs won't be broken. (But you don't need to specify `ChainID` at all - only if for beauty and understanding of code)
+P.S. `################################################################` also works for reveal entry/chain, so existing clients/libs won't be broken. (But you don't have to specify `ChainID` at all - only if for beauty and understanding of code)
