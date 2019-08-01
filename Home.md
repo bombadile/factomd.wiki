@@ -9,7 +9,7 @@ When using this, you must specify the type of the transaction by giving the chai
 * `################################################################` for reveal entry/chain
 Where `#` is the ChainID of the entry
 
-**The proposal consists of 5 parts**
+**The refactoring proposal consists of 5 parts**
 
 We need to discuss and find a consensus for each point.
 
