@@ -9,19 +9,26 @@ When using this, you must specify the type of the transaction by giving the chai
 * `################################################################` for reveal entry/chain
 Where `#` is the ChainID of the entry
 
-**The Proposal:**
-1. When looking for the status of entry, you don't need to specify chainID at all – right now API call works the same when you post EntryHash + ChainID `000…000` / real ChainID / random ChainID. I agree with a propose by Paul Bernier to add value `e` to field `chainId`, that to will maintain consistency and will not confuse developers (https://github.com/FactomProject/factomd/issues/679#issuecomment-478745772);
-2. Add `commitdata` with `transactiondate` into acknowledge of entry/chain reveal - https://github.com/FactomProject/factomd/pull/815;
+**The proposal consists of 5 parts**
+We need to discuss and find a consensus for each point.
+
+1. When looking for the status of entry, you don't need to specify chainID at all – right now API call works the same when you post EntryHash + ChainID `000…000` / real ChainID / random ChainID. I agree with a propose by Paul Bernier to add value `e` to field `chainId`, that to will maintain consistency and will not confuse developers 
+
+2. Add `commitdata` with `transactiondate` into acknowledge of entry/chain reveal.
+I have already sent PR for this: https://github.com/FactomProject/factomd/pull/815
+
 4. Fix `commitdata` of entry/chain commit — block time shown instead of tx time;
+
 5. Remove `transactiondatestring` as redundant information;
+
 6. Write a test for function `HandleV2ACKWithChain` - (endpoint `ack` don't have a test at all).
 
 
-**New description of request will be view as:**
+**New description of API request:**
 
 When using this, you must specify the type of the transaction by giving the chainid field 1 of 3 values:
 * `f` for factoid transactions
 * `c` for entry credit transactions (commit entry/chain)
-* `e` OR `################################################################` for reveal entry/chain
+* `e` for reveal entry/chain
 
-Where `#` is the ChainID of the entry (you don't need to specify ChainID at all - only if for beauty and understanding of code)
+P.S. `################################################################` also works for reveal entry/chain, so existing clients/libs won't be broken. (But you don't need to specify `ChainID` at all - only if for beauty and understanding of code)
