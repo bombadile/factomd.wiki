@@ -20,7 +20,7 @@ I have already sent PR for this: https://github.com/FactomProject/factomd/pull/8
 
 4. Fix bug with `commitdata` of entry/chain commit — the entryblock timestamp is shown instead of tx (commit) timestamp;
 
-5. Remove `transactiondatestring` as redundant information;
+5. Remove `transactiondatestring` from all `ack` API responses as a redundant information;
 
 6. Write a test for function `HandleV2ACKWithChain` - (endpoint `ack` don't have a test at all).
 
