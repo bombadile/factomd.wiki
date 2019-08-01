@@ -10,6 +10,7 @@ When using this, you must specify the type of the transaction by giving the chai
 Where `#` is the ChainID of the entry
 
 **The proposal consists of 5 parts**
+
 We need to discuss and find a consensus for each point.
 
 1. When looking for the status of entry, you don't need to specify chainID at all – right now API call works the same when you post EntryHash + ChainID `000…000` / real ChainID / random ChainID. I agree with a propose by Paul Bernier to add value `e` to field `chainId`, that to will maintain consistency and will not confuse developers 
