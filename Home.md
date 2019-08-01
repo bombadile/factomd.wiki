@@ -13,7 +13,7 @@ Where `#` is the ChainID of the entry
 
 We need to discuss and find a consensus for each point.
 
-1. When looking for the status of entry, you don't need to specify chainID at all – right now API call works the same when you post EntryHash + ChainID `000…000` / real ChainID / random ChainID. I agree with a proposal by Paul Bernier to use `e` into `chainId` field for ack of reveal chain/entry. We keep consistency and will not confuse developers.
+1. When looking for the status of entry, you don't need to specify chainID at all – right now API call works the same when you post EntryHash + ChainID `000…000` / real ChainID / random ChainID. I agree with Paul's proposal to use `e` into `chainId` field for ack of reveal chain/entry. We keep consistency and will not confuse developers.
 
 2. Add `commitdata` with `transactiondate` into acknowledge of entry/chain reveal.
 I have already sent PR for this: https://github.com/FactomProject/factomd/pull/815
