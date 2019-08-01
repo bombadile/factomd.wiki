@@ -18,7 +18,7 @@ We need to discuss and find a consensus for each point.
 2. Add `commitdata` with `transactiondate` into acknowledge of entry/chain reveal.
 I have already sent PR for this: https://github.com/FactomProject/factomd/pull/815
 
-4. Fix `commitdata` of entry/chain commit — block time shown instead of tx time;
+4. Fix bug with `commitdata` of entry/chain commit — the entryblock timestamp is shown instead of tx (commit) timestamp;
 
 5. Remove `transactiondatestring` as redundant information;
 
